@@ -7,9 +7,9 @@ img[data-full-img] {
 }
 
 #lightbox {
-    padding: 2.5rem;
-    border: 5px solid navy ;
-    border-radius: 12px;
+    padding: 2rem;
+    border: 3px solid navy ;
+    border-radius: 10px;
     background-color: white;
 }
 #lightbox[open] {
@@ -33,6 +33,6 @@ dialog#lightbox::backdrop {
 
 #lightbox img {
   display: block;
-  max-width: 80vw;
-  max-height: 70vh;
+  max-width: 400px;
+  max-height: 400px;
 }
