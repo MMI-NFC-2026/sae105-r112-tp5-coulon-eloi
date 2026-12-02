@@ -30,3 +30,8 @@ dialog#lightbox::backdrop {
   }
 }
 
+#lightbox img {
+  display: block;
+  max-width: 80vw;
+  max-height: 70vh;
+}
