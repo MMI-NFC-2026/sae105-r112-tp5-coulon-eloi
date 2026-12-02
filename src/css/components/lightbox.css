@@ -7,6 +7,10 @@ img[data-full-img] {
 }
 
 #lightbox {
+    padding: 2.5rem;
+    border: 5px solid navy ;
+    border-radius: 12px;
+    background-color: white;
 }
 #lightbox[open] {
   animation: zoom-in 600ms;
@@ -16,3 +20,13 @@ img[data-full-img] {
     transform: scale(0.1);
   }
 }
+
+dialog#lightbox::backdrop {
+  animation: backdrop-fade-in 3s;
+}
+@keyframes backdrop-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
